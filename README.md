@@ -43,7 +43,7 @@ Standard VST3 folders if installing on other platforms:
 
 All plugins in this suite are in beta. Prebuilt release downloads currently ship Windows x64 VST3 binaries; macOS and Linux release builds are not kept up to date yet. Releases are unsigned, so Windows SmartScreen may ask for confirmation on first load. Features and UI layouts can change between releases.
 
-Source code lives in a separate private repository.
+Source code is available at [alanmarcero/winamp-classic-visualizer-vst](https://github.com/alanmarcero/winamp-classic-visualizer-vst).
 
 ## Provenance and private use notice
 
