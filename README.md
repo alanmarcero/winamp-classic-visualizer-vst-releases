@@ -12,7 +12,7 @@ Spectrum analyzer and oscilloscope modeled on Winamp's classic 76 x 16 main-wind
 - Left-click the visualizer to cycle between Spectrum analyzer, Oscilloscope, and Disabled; right-click or press **Visualizer Options & Themes** to open the options menu.
 - Spectrum analyzer with Normal, Fire, and Line coloring, Thick or Thin bars, Show peaks toggle, and 5-step bar and peak falloff speeds (Slowest to Fastest).
 - Oscilloscope with Dots, Lines, and Solid trace styles.
-- Selectable refresh rates: Full (70 fps), Half (35 fps), Quarter (18 fps), and Eighth (9 fps).
+- Selectable refresh rates of 70, 35, 23.3, and 17.5 fps, listed under Winamp's labels: Full (70 fps), Half (35 fps), Quarter (18 fps), and Eighth (9 fps).
 - Custom `viscolor.txt` skin palette loading, default Winamp palette, integer window zoom from 1x to 10x, and DAW session recall plus host automation for display controls.
 
 ## Screenshots
